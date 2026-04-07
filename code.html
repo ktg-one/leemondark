@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MONARC | Architectural Financial Strategy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#0d0f0d",
+              "secondary-container": "#44496f",
+              "inverse-surface": "#e3e2df",
+              "tertiary-container": "#ff867a",
+              "on-tertiary-fixed-variant": "#93000b",
+              "error-container": "#93000a",
+              "primary-fixed": "#ffdad5",
+              "secondary": "#bfc3f1",
+              "on-primary-fixed-variant": "#7f2921",
+              "on-surface": "#e3e2df",
+              "on-error-container": "#ffdad6",
+              "primary-container": "#fc8879",
+              "tertiary": "#ffb4ab",
+              "on-primary-container": "#732119",
+              "outline": "#a48b87",
+              "surface-bright": "#383937",
+              "primary": "#ffb4a9",
+              "on-secondary-fixed": "#13183c",
+              "on-secondary-container": "#b5b9e6",
+              "tertiary-fixed-dim": "#ffb4ab",
+              "surface-variant": "#343533",
+              "inverse-primary": "#9e4035",
+              "surface-container-low": "#1b1c1a",
+              "surface-container-highest": "#343533",
+              "error": "#ffb4ab",
+              "on-tertiary-container": "#820009",
+              "secondary-fixed": "#dfe0ff",
+              "surface-container-high": "#292a28",
+              "secondary-fixed-dim": "#bfc3f1",
+              "on-primary-fixed": "#410001",
+              "background": "#121412",
+              "on-tertiary": "#690005",
+              "on-background": "#e3e2df",
+              "on-tertiary-fixed": "#410002",
+              "on-error": "#690005",
+              "on-secondary": "#292d52",
+              "surface-dim": "#121412",
+              "surface": "#121412",
+              "outline-variant": "#56423f",
+              "surface-tint": "#ffb4a9",
+              "primary-fixed-dim": "#ffb4a9",
+              "on-surface-variant": "#dcc0bc",
+              "on-primary": "#60130d",
+              "inverse-on-surface": "#30312e",
+              "tertiary-fixed": "#ffdad6",
+              "surface-container": "#1f201e",
+              "on-secondary-fixed-variant": "#3f446a"
+            },
+            fontFamily: {
+              "headline": ["Playfair Display", "serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Montserrat", "sans-serif"],
+              "brand": ["EB Garamond", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .monarc-indicator {
+            border-left: 2px solid #EE0C1D;
+        }
+        .architectural-line {
+            height: 1px;
+            background-color: #EE0C1D;
+            opacity: 0.3;
+        }
+        .text-coral { color: #FC8879; }
+        .bg-coral { background-color: #FC8879; }
+        .bg-navy { background-color: #0D1236; }
+        .border-vivid-red { border-color: #EE0C1D; }
+    </style>
+</head>
+<body class="bg-[#121412] text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar Shared Component -->
+<nav class="fixed top-0 w-full z-50 bg-[#0D1236]/90 backdrop-blur-xl dark:bg-[#0D1236]/90 flex justify-between items-center px-12 py-6 w-full max-w-none no-border bg-opacity-90 flat no shadows">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-light tracking-[0.2em] text-[#DBDAD6] font-brand">MONARC</span>
+</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-label uppercase tracking-widest text-sm text-[#DBDAD6] hover:text-[#FC8879] transition-colors duration-300" href="#">Advisory</a>
+<a class="font-label uppercase tracking-widest text-sm text-[#DBDAD6] hover:text-[#FC8879] transition-colors duration-300" href="#">Tax</a>
+<a class="font-label uppercase tracking-widest text-sm text-[#DBDAD6] hover:text-[#FC8879] transition-colors duration-300" href="#">Wealth</a>
+<a class="font-label uppercase tracking-widest text-sm text-[#DBDAD6] hover:text-[#FC8879] transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-coral text-on-primary-container px-8 py-3 rounded-none font-label uppercase tracking-widest text-xs font-bold hover:brightness-110 transition-all active:scale-95 duration-200 ease-in-out">
+            Consultation
+        </button>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[921px] flex items-end px-12 pb-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-50 grayscale contrast-125" data-alt="monolithic modern architecture in perth cbd with sharp geometric lines against a deep twilight sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAkrnE8VGg9wtANi_b8hLAGoeaR55PoeaK_crE4GXVOIlSR6bNxnmVGgmguTCnbw8LDr7VchVqh3_2V23HiqErksUzREAw9sIVMj2YrLG_I8AFp8uvZW0u3yjRrJryGcbeXC2jis_mPE2yceg39yH_avXu3z49G6TXZy4igw4NKi9tP2AIB71vc1MBAnY3z0xh-2vnFjLabX7o_tC8_jxX1bUood7pEZiA0DYodQNzbkfuKW4nkojIUCyUF6i3J9a5Ht0NYof9grBD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-navy via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-5xl">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-[1px] bg-vivid-red/60"></div>
+<span class="font-label uppercase tracking-[0.4em] text-coral text-xs">Perth, Western Australia</span>
+</div>
+<h1 class="font-headline text-5xl md:text-8xl leading-none text-white uppercase tracking-tighter mb-8">
+                    Architectural <br/>
+                    Financial <br/>
+                    Strategy
+                </h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-2xl font-light leading-relaxed mb-12">
+                    Beyond accounting. We orchestrate the structural integrity of your wealth, providing the stability required for legacy-level growth.
+                </p>
+<div class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+<button class="bg-coral text-on-primary-container px-12 py-5 font-label uppercase tracking-[0.2em] text-sm font-bold flex items-center gap-4 group">
+                        Explore the Ledger
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</button>
+<div class="flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest text-outline">SME PORTFOLIO SIZE</span>
+<span class="font-brand text-2xl text-white tracking-widest">$1M — $30M</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Architectural Divider -->
+<div class="px-12">
+<div class="architectural-line w-full"></div>
+</div>
+<!-- Core Philosophy: Bento Grid -->
+<section class="py-32 px-12 bg-surface">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-1">
+<div class="md:col-span-4 p-12 bg-navy flex flex-col justify-between min-h-[400px]">
+<div>
+<span class="font-label text-vivid-red text-xs uppercase tracking-[0.3em]">01</span>
+<h3 class="font-headline text-4xl text-white mt-4 uppercase">Precision <br/>First</h3>
+</div>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                        Every transaction is a data point in a larger structural narrative. We treat your ledger as an architectural blueprint.
+                    </p>
+</div>
+<div class="md:col-span-4 p-12 bg-coral text-on-primary-container flex flex-col justify-between min-h-[400px]">
+<div>
+<span class="font-label text-on-primary-container/60 text-xs uppercase tracking-[0.3em]">02</span>
+<h3 class="font-headline text-4xl mt-4 uppercase">The <br/>Ledger Mark</h3>
+</div>
+<p class="font-body text-on-primary-container text-sm leading-relaxed">
+                        Our signature "Vivid Red" rigor ensures no asset is left unoptimized and no risk is left uncalculated.
+                    </p>
+</div>
+<div class="md:col-span-4 p-12 bg-surface-container flex flex-col justify-between min-h-[400px]">
+<div>
+<span class="font-label text-vivid-red text-xs uppercase tracking-[0.3em]">03</span>
+<h3 class="font-headline text-4xl text-white mt-4 uppercase">Warm <br/>Rigor</h3>
+</div>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                        The relationship of a family office with the precision of a global institutional bank.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Services: High-Contrast Editorial Layout -->
+<section class="py-32 bg-[#121412]">
+<div class="px-12 mb-24 flex flex-col md:flex-row justify-between items-end gap-12">
+<div class="max-w-2xl">
+<h2 class="font-headline text-6xl text-white uppercase tracking-tighter mb-8 leading-tight">
+                        Legacy Orchestration <br/>for the $1M–$30M Enterprise
+                    </h2>
+</div>
+<div class="monarc-indicator pl-8 py-2">
+<p class="font-label text-xs uppercase tracking-[0.2em] text-outline max-w-xs">
+                        Every financial decision is a brick in a larger legacy. We ensure the mortar is indestructible.
+                    </p>
+</div>
+</div>
+<div class="space-y-1">
+<!-- Service Item 01 -->
+<div class="group px-12 py-16 hover:bg-navy transition-colors duration-500 border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-12 items-center gap-8">
+<div class="md:col-span-1">
+<span class="font-label text-outline group-hover:text-vivid-red transition-colors">01</span>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-headline text-3xl text-white uppercase group-hover:text-coral transition-colors">Strategic Advisory</h4>
+</div>
+<div class="md:col-span-5">
+<p class="font-body text-on-surface-variant">Growth and exit planning tailored for high-value SMEs evolving beyond their current limitations.</p>
+</div>
+<div class="md:col-span-2 text-right">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-white transition-all transform group-hover:translate-x-4">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Service Item 02 -->
+<div class="group px-12 py-16 hover:bg-navy transition-colors duration-500 border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-12 items-center gap-8">
+<div class="md:col-span-1">
+<span class="font-label text-outline group-hover:text-vivid-red transition-colors">02</span>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-headline text-3xl text-white uppercase group-hover:text-coral transition-colors">Tax Optimization</h4>
+</div>
+<div class="md:col-span-5">
+<p class="font-body text-on-surface-variant">Meticulous compliance meets creative structural efficiency to preserve what you've built.</p>
+</div>
+<div class="md:col-span-2 text-right">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-white transition-all transform group-hover:translate-x-4">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Service Item 03 -->
+<div class="group px-12 py-16 hover:bg-navy transition-colors duration-500 border-t border-b border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-12 items-center gap-8">
+<div class="md:col-span-1">
+<span class="font-label text-outline group-hover:text-vivid-red transition-colors">03</span>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-headline text-3xl text-white uppercase group-hover:text-coral transition-colors">Wealth Orchestration</h4>
+</div>
+<div class="md:col-span-5">
+<p class="font-body text-on-surface-variant">Protecting the private assets of the families behind Perth's most successful businesses.</p>
+</div>
+<div class="md:col-span-2 text-right">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-white transition-all transform group-hover:translate-x-4">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Authority Section -->
+<section class="py-32 px-12 relative overflow-hidden">
+<div class="absolute right-0 top-0 w-1/3 h-full bg-navy/20 -z-10 border-l border-white/5"></div>
+<div class="flex flex-col md:flex-row gap-24 items-center">
+<div class="w-full md:w-1/2">
+<div class="relative">
+<img class="w-full aspect-[4/5] object-cover grayscale opacity-80" data-alt="abstract architectural close-up of sharp concrete stairs and glass at elisabeth quay perth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdc6RrLl1JmEGrSv3yGsEF45SOd0zHd5RpEc7ZAQOJH_c7XFvudJBXDPZG7V4D2LQ9RJCZ9g9NaDYBkG9akNdYT1r6AtcvdnTy7a8DFYK5wvP9Pt_xTa0Ot8ue9QK22ERIAOCzQ9PXq8QXtUj-PYieGNcyyTiLeZk2Weg0CipgdeflWOljgncGw9wKUmW6pioTDAdAluYjA8cVg7ldaWzkiRd4gNA_lBivriScWIOtLHLxUnAGWkd8xvKDRioZluQqFG5-AxvDUeX3"/>
+<div class="absolute -bottom-8 -right-8 bg-coral p-12 text-on-primary-container max-w-xs">
+<h5 class="font-headline text-2xl uppercase mb-4 leading-tight">Institutional <br/>Rigour</h5>
+<p class="font-body text-xs uppercase tracking-widest font-bold">Local Authority. Global Standards.</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-12">
+<div class="monarc-indicator pl-12">
+<h2 class="font-headline text-5xl text-white uppercase tracking-tighter mb-6">Perth's Financial Architects</h2>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                            Headquartered in Western Australia, Monarc Editorial serves a distinct clientele: the founders and stewards of Perth's mid-market backbone. We understand the unique economic landscape of the West, providing the structural oversight required for multi-generational wealth.
+                        </p>
+<div class="flex gap-8">
+<div class="flex flex-col">
+<span class="font-brand text-4xl text-white">24+</span>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Years of Stability</span>
+</div>
+<div class="flex flex-col">
+<span class="font-brand text-4xl text-white">400+</span>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Enterprises Managed</span>
+</div>
+</div>
+</div>
+<div class="px-12">
+<button class="font-label uppercase tracking-[0.3em] text-vivid-red text-xs font-bold flex items-center gap-4 group">
+                            Our Methodology
+                            <span class="w-8 h-[1px] bg-vivid-red group-hover:w-16 transition-all"></span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-[#0D1236] dark:bg-[#0D1236] w-full pt-24 pb-12 tonal-shift bg-[#0D1236] flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-end px-12 w-full border-t border-[#DBDAD6]/10 py-12">
+<div class="flex flex-col gap-8 mb-12 md:mb-0 w-full md:w-auto">
+<span class="text-xl font-light tracking-[0.1em] text-[#DBDAD6] font-brand">MONARC</span>
+<p class="font-label text-xs tracking-tighter text-[#DBDAD6]/60 max-w-xs">
+                    Lee Monarc Editorial. The structural foundation for Western Australian legacy business.
+                </p>
+</div>
+<div class="flex flex-col items-end gap-12 w-full md:w-auto">
+<div class="flex gap-8">
+<a class="font-label text-xs tracking-tighter text-[#DBDAD6]/40 hover:text-[#FC8879] transition-colors" href="#">Privacy Policy</a>
+<a class="font-label text-xs tracking-tighter text-[#DBDAD6]/40 hover:text-[#FC8879] transition-colors" href="#">Terms of Service</a>
+<a class="font-label text-xs tracking-tighter text-[#DBDAD6]/40 hover:text-[#FC8879] transition-colors" href="#">Disclaimer</a>
+<a class="font-label text-xs tracking-tighter text-[#DBDAD6]/40 hover:text-[#FC8879] transition-colors" href="#">SME Resources</a>
+</div>
+<p class="font-label text-xs tracking-tighter text-[#DBDAD6]/60 opacity-80 hover:opacity-100 duration-300">
+                    © 2024 Lee Monarc Editorial. Perth, Western Australia.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
